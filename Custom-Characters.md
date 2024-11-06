@@ -18,7 +18,7 @@ Once done, put it in ``mods/your-mod/registry/ui/freeplay/styles/char-name.json`
 ## Adding songs for custom character
 
 To add a song for your character, set it's name in the metadata file for that song.
-See [here](https://github.com/Psych-Slice/P-Slice/wiki/Song-Metadata) for more information about song's metadata.
+See [here](https://github.com/Psych-Slice/P-Slice/wiki/Metadata) for more information about song's metadata.
 
 **Don't forget to add a pixel icon for your character**
 
