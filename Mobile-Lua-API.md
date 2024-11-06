@@ -1,3 +1,5 @@
+### Note: These functions are only available on builds with ``TOUCH_CONTROLS_ALLOWED`` (by default on mobile)
+
 # Extra Buttons Functions
 
 > The button argument in all of these functions can be either `"first"` or `"second"`
