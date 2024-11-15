@@ -23,7 +23,3 @@ They're used to implement custom characters and custom Freeplay styles.
 ### custom commercials
 
 If your mod is either is global or loaded as the first mod, you can add additional commercials in `videos/commercials` to be used an AttractState
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
