@@ -27,9 +27,9 @@ In settings there are a few additional options for freeplay:
 
 |With|Without|
 |-|-|
-|![](https://github.com/Psych-Slice/misc/blob/main/color-on.png?raw=true)| ![](https://github.com/Psych-Slice/misc/blob/main/color-off.png?raw=true)
+|![](https://github.com/Psych-Slice/misc/blob/main/freeplay/color-on.png?raw=true)| ![](https://github.com/Psych-Slice/misc/blob/main/freeplay/color-off.png?raw=true)
 > Special freeplay cards
 
 |With | Without|
 |-|-|
-|![](https://github.com/Psych-Slice/misc/blob/main/pico-normal.png?raw=true) | ![](https://github.com/Psych-Slice/misc/blob/main/pico-bf.png?raw=true) |
+|![](https://github.com/Psych-Slice/misc/blob/main/freeplay/pico-normal.png?raw=true) | ![](https://github.com/Psych-Slice/misc/blob/main/freeplay/pico-bf.png?raw=true) |

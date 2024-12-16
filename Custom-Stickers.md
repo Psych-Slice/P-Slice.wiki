@@ -35,13 +35,13 @@ Sets "STICKER_PACK"
 
 | "all" | "parents" |
 |-|-|
-| ![](https://github.com/Psych-Slice/misc/blob/main/all.png?raw=true)  | ![](https://github.com/Psych-Slice/misc/blob/main/parents.png?raw=true)|
+| ![](https://github.com/Psych-Slice/misc/blob/main/stickers/all.png?raw=true)  | ![](https://github.com/Psych-Slice/misc/blob/main/stickers/parents.png?raw=true)|
 
 > STICKER_PACK
 
 |"sticker-set-1"| Invalid pack|
 |-|-|
-| ![](https://github.com/Psych-Slice/misc/blob/main/all.png?raw=true)  | ![](https://github.com/Psych-Slice/misc/blob/main/invalid.png?raw=true)|
+| ![](https://github.com/Psych-Slice/misc/blob/main/stickers/all.png?raw=true)  | ![](https://github.com/Psych-Slice/misc/blob/main/stickers/invalid.png?raw=true)|
 ## stickers.json format
 ```jsonc
 {
