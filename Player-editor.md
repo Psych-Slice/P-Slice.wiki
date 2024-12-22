@@ -22,6 +22,9 @@ In case you're confused about the exact paths for those assets, feel free to ope
 >Readable name
 
 The human readable name for your character to be used for... *something*
+>Show unassigned songs
+
+If checked, this character will also own any song, that isn't owned by any character ("freeplayCharacter" is empty in the manifest)
 >Position
 
 Sets the position of character in the select screen. I won't explain it any further, so just play around and see for yourself.
