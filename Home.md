@@ -6,14 +6,6 @@ While you're here, feel free to join [P-Slice discord server](https://discord.gg
 
 Below is a fallback list of topics not yet covered by the wiki:
 
-### custom freeplay icons
-
-Freeplay supports 3 types of icons:
-- FNF pre 0.3 (using character's head icon)
-- FNF 0.3+ (located in `images/freeplay/icons/{charId}pixel.png`)
-- FNF 0.5+ (sparrow sprite located in `images/freeplay/icons/{charId}pixel` with .PNG and .XML files)
->  {charId} is the name of the character icon.
-
 
 ### registry folder
 Mods can contain a `registry` folder containing entries for P-Slice's registry system (structure is the same as in V-Slice)

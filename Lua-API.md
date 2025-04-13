@@ -3,9 +3,14 @@
 > versionPS
 
 Returns a version of P-Slice the script is running on
-> markAsPicoCapable()
+> markAsPicoCapable(force:Bool = false)
 
 Adds additional code responsible for Nene's behaviour. This includes adding ABot to Nene (with proper visualiser). 
+
+Optionally let's you ignore checks for Nene and add ABot with whatever gf you have on your stage (in case you want a standalone ABot) 
+> changeTransStickers(stickerSet:String,stickerPack:String)
+
+Changes the sticker set and pack for the next transition. You can set a argument value to "null" in case you don't want to change it.
 
 
 # Extra Buttons Functions
