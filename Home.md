@@ -3,15 +3,14 @@
 Here you can read about modding features and utilities provided by P-Slice.
 
 While you're here, feel free to join [P-Slice discord server](https://discord.gg/9FCyCqEvRf) for more direct communication (or to hang out with others)
+#### Compilation notes:
+Libraries used to compile P-Slice will drastically change depending on which platform (and variant) you are compiling. 
+Scripts for automatic dependency installation are located in the ``setup`` folder
 
-Below is a fallback list of topics not yet covered by the wiki:
+[Haxe 4.3.6](https://haxe.org/download/version/4.3.6/)
 
+- unix.sh - for compiling on Linux and MacOS
+- windows.bat - for compiling for Windows
+- windows-msvc.bat - for installing cpp compiler for Windows
+- mobile.sh - For mobile and ARM devices
 
-### registry folder
-Mods can contain a `registry` folder containing entries for P-Slice's registry system (structure is the same as in V-Slice)
-
-They're used to implement custom characters and custom Freeplay styles.
-
-### custom commercials
-
-If your mod is either is global or loaded as the first mod, you can add additional commercials in `videos/commercials` to be used an AttractState

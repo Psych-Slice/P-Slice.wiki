@@ -1,6 +1,7 @@
 # Custom backing cards
-
+![gooey](https://github.com/Psych-Slice/misc/blob/main/freeplay/gooey_card.png?raw=true)
 You can add a custom backing card to a character by creating a new script file in ``mods/mod-name/registry/cards/<charId>.hx``
+Here's an [example script](https://github.com/Psych-Slice/misc/blob/main/freeplay/example_card.hx)
 
 This works similarly to the custom loading screen scripts.
 
@@ -9,32 +10,26 @@ This works similarly to the custom loading screen scripts.
 
 Gives access to the backing card (That's where you add all your fancy props to freeplay)
 
-> backingTextYeah
-
-The text that shows up when you select a song in freeplay
-
-> orangeBackShit
-
-> alsoOrangeLOL
-
-> pinkBack
-
-> confirmGlow
-
-> confirmGlow2
-
-> confirmTextGlow
-
-> cardGlow
-
 > add(sprite:FlxSprite)
 
+Adds the given sprite
+
 > remove(sprite:FlxSprite)
+
+Removes the given sprite
 
 > insert(position:Int,sprite:FlxSprite)
 
 Inserts your sprite to the given ``position``
-
+#### Objects
+- backingTextYeah
+- orangeBackShit
+- alsoOrangeLOL
+- pinkBack
+- confirmGlow
+- confirmGlow2
+- confirmTextGlow
+- cardGlow
 ## Callbacks
 > onCreate()
 
@@ -48,7 +43,7 @@ Called when **actually** creating your card. Here you can start adding things to
 Called when DJ is done with his init animation. That also lets the player use the freeplay menu.
 > beatHit(curBeat:Int)
 
-Called then the a beat hits with it's number.
+Called when a beat hits with the number of the beat.
 > confirm()
 
 Called when the player selects a song.
@@ -57,10 +52,10 @@ Called when the player selects a song.
 Called when entering character selection screen.
 > disappear()
 
-Called when exiting the freeplay.
+Called when exiting the Freeplay.
 > applyExitMovers(?exitMovers:FreeplayState.ExitMoverData, ?exitMoversCharSel:FreeplayState.ExitMoverData)
 
-Called when requesting the information about the movement of elements when exiting from freeplay/to char select.
+Called when requesting the information about the movement of elements when exiting from Freeplay/to char select.
 
 ``ExitMoverData`` is a map from FlxSprite to 
 ```json

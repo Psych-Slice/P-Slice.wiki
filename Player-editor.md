@@ -1,8 +1,8 @@
 # Playable characters
 
-Those are new type of character, which can be selected from character select screen and change the songs available in freeplay.
+Those are new type of characters, which can be selected from character select screen and change the songs available in Freeplay.
 
-Editor for those is acsessable from the master debug menu under the name of "Player editor"
+Editor for those is accessible from the master debug menu under the name of "Player editor"
 
 This editor saves characters in the same format V-Slice(Base game) uses, which means you could also use this as an aid in creating custom characters for V-Slice mods.
 
@@ -32,7 +32,7 @@ Sets the position of character in the select screen. I won't explain it any furt
 
 Reloads the character from the available characters either in your mod, or in the base P-Slice. 
 
-It loads "<name>.json" character file.
+It loads "\<name\>.json" character file.
 >Anims preview
 
 Opens up [animation previewer](#animation-previewer) for your character's "chill" sprite. 
@@ -50,7 +50,7 @@ Opens up [animation previewer](#animation-previewer) for your gf's "chill" sprit
 Reloads gf's sprite from provided "Asset path" loading with JSFL metadata from "JSFL anim folder".
 > Asset path
 
-The path to your gf's atlas sprite. It's originated from either "mods/<your-mod>/images/" or "assets/shared/images"
+The path to your gf's atlas sprite. It's originated from either "mods/\<your-mod\>/images/" or "assets/shared/images"
 > JSFL anim folder
 
 The path to the JSFL folder with metadata used to define her sliding movement. Funkin Crew would probably be able to tell more about this format.
@@ -66,6 +66,10 @@ It allows you to to preview the animations of your characters. It does that by g
 
 Controls for it are located in the help menu (in the bottom right corner)
 
+## Results screen editor
+![anim view](https://github.com/Psych-Slice/misc/blob/main/charEdit/results_editor.png?raw=true)
+
+Here you can edit the animations for your character on the result screen. You can click F1 to bring the window with useful key binds in the editor.
 ## Freeplay editor
 
 ![freeplay](https://github.com/Psych-Slice/misc/blob/main/charEdit/freeplat_1.png?raw=true)
@@ -77,7 +81,7 @@ This section lets you customise the way your character will appear in the freepl
 
 > Asset path
 
-Path to your freeplat DJ. It's originated from either "mods/<your-mod>/images/" or "assets/shared/images".
+Path to your freeplat DJ. It's originated from either "mods/\<your-mod\>/images/" or "assets/shared/images".
 > Reload
 
 Reloads your freeplay DJ sprite from the "Asset path".
