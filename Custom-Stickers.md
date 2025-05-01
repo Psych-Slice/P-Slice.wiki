@@ -33,9 +33,9 @@ Sets "STICKER_PACK"
 > STICKER_SET
 
 
-| "all" | "parents" |
-|-|-|
-| ![](https://github.com/Psych-Slice/misc/blob/main/stickers/all.png?raw=true)  | ![](https://github.com/Psych-Slice/misc/blob/main/stickers/parents.png?raw=true)|
+| "all"                                                                        | "parents"                                                                        |
+| ---------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| ![](https://github.com/Psych-Slice/misc/blob/main/stickers/all.png?raw=true) | ![](https://github.com/Psych-Slice/misc/blob/main/stickers/parents.png?raw=true) |
 
 > STICKER_PACK
 

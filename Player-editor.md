@@ -70,6 +70,58 @@ Controls for it are located in the help menu (in the bottom right corner)
 ![anim view](https://github.com/Psych-Slice/misc/blob/main/charEdit/results_editor.png?raw=true)
 
 Here you can edit the animations for your character on the result screen. You can click F1 to bring the window with useful key binds in the editor.
+
+ - For Atlas sprites, the animations played is "" (which corresponds to it's main symbol)
+ - For Sparrow sprites, the animation is created form an empty prefix (all declared frames are used) 
+#### "General" section
+![](https://raw.githubusercontent.com/Psych-Slice/misc/refs/heads/main/charEdit/result_general.png?raw=true)
+> Rank
+
+Selects the rating you want to edit animation for. Changing this will reload all props.
+> Object
+
+Selects an object you want to edit. You can head to the "Properties" to change the properties of the selected object (or use keyboard/touch buttons)
+> Rank music 
+
+The path to the music to be played on the selected rank results screen. The path must point to a directory (just like in V-Slice)
+> New sparrow
+
+Makes new sparrow sprite. You can then select it from the "Objects" list.
+> New atlas
+
+Makes new Animate atlas sprite. You can then select it from the "Objects" list.
+#### "Properties" section
+| **Empty**                                                                                                              | **Sparrow**                                                                                                              | **Atlas**                                                                                                              |
+| ---------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------- |
+| ![](https://raw.githubusercontent.com/Psych-Slice/misc/refs/heads/main/charEdit/results_properties_empty.png?raw=true) | ![](https://raw.githubusercontent.com/Psych-Slice/misc/refs/heads/main/charEdit/results_properties_sparrow.png?raw=true) | ![](https://raw.githubusercontent.com/Psych-Slice/misc/refs/heads/main/charEdit/results_properties_atlas.png?raw=true) |
+Depending on the type of object chosen on the "Objects" list, the available options will differ.
+> Image path
+
+The path to the image for the sprite 
+- For sparrow sprites that is .png/.xml file names
+- For Atlas sprites that is a directory to the sprite's texture data
+> Offsets
+
+Changes the sprite's position. You can also move those with 
+>Delay
+
+Changes time this sprite should wait before playing it's animation.
+>Scale
+
+Changed this sprite's scale. 
+You might have to move the sprite after updating this value to update it's position correctly.
+> Start label
+
+If provided, this will be the label this sprite uses to play the animation for the first time. 
+> Loopable
+
+If checked, allows this sprite to loop either on a given label, or a frame number.
+>Loop frame
+
+The frame this sprite should start on when the animation loops. Useful if you have a start and loop frames in one animation.
+> Loop label
+
+If provided, this will be the label this sprite uses to loop the animation (instead of loop frame). 
 ## Freeplay editor
 
 ![freeplay](https://github.com/Psych-Slice/misc/blob/main/charEdit/freeplat_1.png?raw=true)
