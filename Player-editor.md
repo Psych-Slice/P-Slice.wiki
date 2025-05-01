@@ -94,6 +94,7 @@ Makes new Animate atlas sprite. You can then select it from the "Objects" list.
 | **Empty**                                                                                                              | **Sparrow**                                                                                                              | **Atlas**                                                                                                              |
 | ---------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------- |
 | ![](https://raw.githubusercontent.com/Psych-Slice/misc/refs/heads/main/charEdit/results_properties_empty.png?raw=true) | ![](https://raw.githubusercontent.com/Psych-Slice/misc/refs/heads/main/charEdit/results_properties_sparrow.png?raw=true) | ![](https://raw.githubusercontent.com/Psych-Slice/misc/refs/heads/main/charEdit/results_properties_atlas.png?raw=true) |
+
 Depending on the type of object chosen on the "Objects" list, the available options will differ.
 > Image path
 
