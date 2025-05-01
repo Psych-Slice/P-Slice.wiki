@@ -109,7 +109,8 @@ Changes time this sprite should wait before playing it's animation.
 >Scale
 
 Changed this sprite's scale. 
-You might have to move the sprite after updating this value to update it's position correctly.
+The editor might not reflect changes to this value properly.
+Exiting and reopening it *should* fix the issue for now.
 > Start label
 
 If provided, this will be the label this sprite uses to play the animation for the first time. 
