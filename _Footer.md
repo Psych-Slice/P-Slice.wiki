@@ -1,1 +1,1 @@
-Hey guys, you should restrict the page so that only you can write on it.
+Hey guys, you should restrict the page every people can write on it.
