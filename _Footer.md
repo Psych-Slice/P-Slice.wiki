@@ -1,1 +1,1 @@
-lol
+Hey guys, you should restrict the page so that only you can write on it.
