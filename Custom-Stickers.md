@@ -20,13 +20,17 @@ In it there should be:
 
 ## Using custom stickers
 
->setPropertyFromClass("substates.StickerSubState", "STICKER_SET", "sticker-set-1") 
+>setPropertyFromClass("mikolka.vslice.StickerSubState", "STICKER_SET", "sticker-set-1") 
 
 sets "STICKER_SET"
 
->setPropertyFromClass("substates.StickerSubState", "STICKER_PACK", "all") 
+>setPropertyFromClass("mikolka.vslice.StickerSubState", "STICKER_PACK", "all") 
 
 Sets "STICKER_PACK"
+
+>changeTransStickers("sticker-set-1","all")
+
+Sets both "STICKER_SET" and "STICKER_PACK". Can set either value to "null" to not change the value.
 
 ## Examples
 
