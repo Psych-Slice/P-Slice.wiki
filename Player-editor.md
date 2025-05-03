@@ -4,7 +4,7 @@ Those are new type of characters, which can be selected from character select sc
 
 Editor for those is accessible from the master debug menu under the name of "Player editor"
 
-This editor saves characters in the same format V-Slice(Base game) uses, which means you could also use this as an aid in creating custom characters for V-Slice mods.
+This editor saves characters in the same format V-Slice (Base game) uses, which means you could also use this as an aid in creating custom characters for V-Slice mods.
 
 ## Char select editor
 Upon opening you should see the screen like this:
@@ -21,7 +21,7 @@ The **real** name of your character (also known as it's "id"). It determinates w
 In case you're confused about the exact paths for those assets, feel free to open the game from "cmd.exe" and look into the logs. 
 >Readable name
 
-The human readable name for your character to be used for... *something*
+The human readable name for your character to be used for... *something* (In V-Slice [base game], this is used for the "You can now play as" screen.) 
 >Show unassigned songs
 
 If checked, this character will also own any song, that isn't owned by any character ("freeplayCharacter" is empty in the manifest)
