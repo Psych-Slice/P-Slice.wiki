@@ -44,4 +44,8 @@ Here are the fields as described above (except song length as this one is set au
 - A list of songs containing alternative vocals for the current song.
 - It can be then selected from Inst menu after selecting it in freeplay.
 
+> Has erect variant (``allowErectVariants``)
+- Treats "Erect" and "Nightmare" difficulties of this song as a separate variant (located in the 'song-erect' song).
+- You need to have this difficulties defined in the week file for this song and erect song variant for this to work properly. 
+
 One you're done click "Export metadata" to save them as a "metadata.json" file.
