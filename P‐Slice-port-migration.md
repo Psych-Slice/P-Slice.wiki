@@ -21,6 +21,7 @@ For testing purposes, a new test key is also provided with this change *(so you 
 3. Uninstall old P-Slice version you have installed
 4. Install the regular version (so **not the update one**)
 5. When asked about found save *(Migration save data found!!!)*, press A to import it.
+  - If you haven't got this prompt, delete the app data for P-Slice (or reinstall it)
 6. Open P-Slice again
 
 And you're done! 
