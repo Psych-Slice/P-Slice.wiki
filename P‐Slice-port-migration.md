@@ -14,12 +14,12 @@ For testing purposes, a new test key is also provided with this change *(so you 
 ## How to migrate?
 
 1. Update your current P-Slice version with the **"update"** version of P-Slice 3.3
-2. When you see a disclaimer about the old key, press A to export your save data
+2. When you see a disclaimer about the old key *(You are using a build with the old signing keys!)*, press A to export your save data.
 
 #### You should land here after doing that
 
 3. Uninstall old P-Slice version
 4. Install the regular version (so not the update one)
-5. When asked about found save, press A to import it.
+5. When asked about found save *(Migration save data found!!!)*, press A to import it.
 
 And you're done! 
